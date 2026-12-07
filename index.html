@@ -8,7 +8,13 @@
   <link rel="stylesheet" href="https://nwc2027.com/themes/nwc_theme/build/main.min.css">
   <link rel="stylesheet" href="https://nwc2027.com/themes/nwc_theme/src/theme.css">
   <style>
-    /* Fade the accent out to the left. Done in CSS because Safari mis-renders the SVG <mask> the site's accents used. */
+    /*
+      Safari fix: Safari mis-renders the fade <mask> inside each *-accent.svg when loaded via <img>.
+      1. Use the SVGs in accents/ of https://github.com/StudioMASS/nwc-team-cards, already fixed
+         (fade mask and opacity removed, run through svgo).
+      2. Add .accent-fade and the team's opacity to the accent <img> (values on each <img> below).
+      Tailwind v4.1+: mask-[linear-gradient(to_left,rgb(0_0_0/.8),rgb(0_0_0/.64)_49.9%,rgb(0_0_0/.08)_85.2%,transparent)]
+    */
     .accent-fade {
       mask-image: linear-gradient(to left, rgb(0 0 0 / .8), rgb(0 0 0 / .64) 49.9%, rgb(0 0 0 / .08) 85.2%, transparent);
     }
