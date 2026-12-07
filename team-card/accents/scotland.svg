@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#scotland_svg__a)">
+    <path fill="#fff" d="M-43 0h260v150H-43z"/>
+    <g clip-path="url(#scotland_svg__b)">
+      <path fill="#005eb8" d="M217-3H-43v156h260z"/>
+      <path fill="#fff" d="M225.026 10.377 117.321 75l107.705 64.623-16.052 26.754L87 93.192l-121.974 73.185-16.052-26.754L56.679 75-51.026 10.377l16.052-26.754L87 56.807l121.974-73.184z"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="scotland_svg__a">
+      <path fill="#fff" d="M-43 0h260v150H-43z"/>
+    </clipPath>
+    <clipPath id="scotland_svg__b">
+      <path fill="#fff" d="M-43-3h260v156H-43z"/>
+    </clipPath>
+  </defs>
+</svg>

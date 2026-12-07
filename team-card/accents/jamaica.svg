@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#jamaica_svg__a)">
+    <path fill="#fff" d="M-44-4h272v157H-44z"/>
+    <g clip-path="url(#jamaica_svg__b)">
+      <path fill="#007749" d="M-65-4h314v157H-65z"/>
+      <mask id="jamaica_svg__c" width="314" height="157" x="-65" y="-4" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M-65-4h314v157H-65z"/>
+      </mask>
+      <g mask="url(#jamaica_svg__c)">
+        <path fill="#000" d="M-117.333-30.167v209.333L301.334-30.167v209.333z"/>
+        <path fill="#ffb81c" d="M314.416 200.336 92 89.127l-222.417 111.209V-51.336L92 59.872 314.416-51.336zm-418.666-42.339L62.744 74.5-104.25-8.998zM121.255 74.5l166.995 83.497V-8.998z"/>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="jamaica_svg__a">
+      <path fill="#fff" d="M-44-4h272v157H-44z"/>
+    </clipPath>
+    <clipPath id="jamaica_svg__b">
+      <path fill="#fff" d="M-65-4h314v157H-65z"/>
+    </clipPath>
+  </defs>
+</svg>

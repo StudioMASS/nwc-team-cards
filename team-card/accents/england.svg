@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#england_svg__a)">
+    <path fill="#fff" d="M-38 0h260v150H-38z"/>
+    <g clip-path="url(#england_svg__b)">
+      <path fill="#fff" d="M-38-3h260v156H-38"/>
+      <path fill="#c8102e" d="M107.6-3v62.4H222v31.2H107.6V153H76.4V90.6H-38V59.4H76.4V-3z"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="england_svg__a">
+      <path fill="#fff" d="M-38 0h260v150H-38z"/>
+    </clipPath>
+    <clipPath id="england_svg__b">
+      <path fill="#fff" d="M-38-3h260v156H-38z"/>
+    </clipPath>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#st-vincent-and-grenadines_svg__a)">
+    <path fill="#fff" d="M-77-37h344v199H-77z"/>
+    <g clip-path="url(#st-vincent-and-grenadines_svg__b)">
+      <path fill="#fcd022" d="M-77-52.167h344v229.333H-77z"/>
+      <path fill="#002674" d="M-77-52.167H9v229.333h-86z"/>
+      <path fill="#007c2e" d="M181-52.167h86v229.333h-86zM69.2 22.312 90.7 59.55 69.2 96.79 47.7 59.55zm51.6 0 21.5 37.238-21.5 37.24-21.5-37.24zM95 66.998l21.5 37.239L95 141.476l-21.5-37.239z"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="st-vincent-and-grenadines_svg__a">
+      <path fill="#fff" d="M-77-37h344v199H-77z"/>
+    </clipPath>
+    <clipPath id="st-vincent-and-grenadines_svg__b">
+      <path fill="#fff" d="M-77-52.167h344v229.333H-77z"/>
+    </clipPath>
+  </defs>
+</svg>

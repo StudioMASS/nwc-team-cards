@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#namibia_svg__a)">
+    <path fill="#fff" d="M0-3h411v238H0z"/>
+    <g clip-path="url(#namibia_svg__b)">
+      <path fill="#003580" d="M0 253V-21h411z"/>
+      <path fill="#009543" d="M411-21v274H0z"/>
+      <mask id="namibia_svg__c" width="411" height="274" x="0" y="-21" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M0-21h411v274H0z"/>
+      </mask>
+      <g mask="url(#namibia_svg__c)">
+        <path fill="#fff" d="m436.331 16.997-411 274-50.662-75.994 411-274z"/>
+        <path fill="#d21034" d="m429.999 7.497-411 274-37.997-56.995 411-274z"/>
+      </g>
+      <path fill="#ffce00" d="m82.2 7.957 7.092 19.203 15.741-13.084-3.457 20.176 20.171-3.462-13.079 15.746 19.199 7.088-19.199 7.092 13.079 15.741L101.576 73l3.457 20.176-15.741-13.084L82.2 99.29l-7.092-19.198-15.742 13.084L62.825 73l-20.171 3.457L55.73 60.716l-19.198-7.092 19.198-7.088L42.653 30.79l20.17 3.462-3.456-20.176 15.74 13.084z"/>
+      <path fill="#003580" d="M105.033 53.624c0-12.61-10.223-22.834-22.833-22.834S59.367 41.013 59.367 53.624 69.589 76.457 82.2 76.457s22.833-10.223 22.833-22.833m4.567 0c0 15.132-12.268 27.4-27.4 27.4-15.133 0-27.4-12.268-27.4-27.4 0-15.133 12.267-27.4 27.4-27.4s27.4 12.267 27.4 27.4"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="namibia_svg__a">
+      <path fill="#fff" d="M0-3h411v238H0z"/>
+    </clipPath>
+    <clipPath id="namibia_svg__b">
+      <path fill="#fff" d="M0-21h411v274H0z"/>
+    </clipPath>
+  </defs>
+</svg>

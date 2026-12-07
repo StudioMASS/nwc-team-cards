@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#trinidad-and-tobago_svg__a)">
+    <path fill="#fff" d="M-62 0h260v150H-62z"/>
+    <g clip-path="url(#trinidad-and-tobago_svg__b)">
+      <path fill="#da1a35" d="M-62-3h260v156H-62z"/>
+      <path fill="#fff" d="m-62-3 180.483 156H198L17.517-3z"/>
+      <path fill="#000" d="m-48.74-3 180.474 156h53.014L4.265-3z"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="trinidad-and-tobago_svg__a">
+      <path fill="#fff" d="M-62 0h260v150H-62z"/>
+    </clipPath>
+    <clipPath id="trinidad-and-tobago_svg__b">
+      <path fill="#fff" d="M-62-3h260v156H-62z"/>
+    </clipPath>
+  </defs>
+</svg>

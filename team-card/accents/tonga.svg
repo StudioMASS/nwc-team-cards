@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#tonga_svg__a)">
+    <path fill="#fff" d="M-42-2h524v304H-42z"/>
+    <g clip-path="url(#tonga_svg__b)">
+      <path fill="#c10000" d="M-42-2h608v304H-42z"/>
+      <path fill="#fff" d="M-42-2h253.333v152H-42z"/>
+      <path fill="#c10000" d="M65.667 17h38v114h-38z"/>
+      <path fill="#c10000" d="M27.667 55h114v38h-114z"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="tonga_svg__a">
+      <path fill="#fff" d="M-42-2h524v304H-42z"/>
+    </clipPath>
+    <clipPath id="tonga_svg__b">
+      <path fill="#fff" d="M-42-2h608v304H-42z"/>
+    </clipPath>
+  </defs>
+</svg>

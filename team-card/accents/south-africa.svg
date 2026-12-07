@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="none" viewBox="0 0 150 150">
+  <g clip-path="url(#south-africa_svg__a)">
+    <path fill="#fff" d="M-27-1h262v152H-27z"/>
+    <g clip-path="url(#south-africa_svg__b)">
+      <path fill="#e03c31" d="M-27-12.333h262V75H104z"/>
+      <path fill="#001489" d="M-27 162.333h262V75H104z"/>
+      <mask id="south-africa_svg__c" width="262" height="176" x="-27" y="-13" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M-27-12.333h262v174.667H-27z"/>
+      </mask>
+      <g mask="url(#south-africa_svg__c)">
+        <path fill="#fff" d="M112.814 45.89H235v58.221H112.814L-56.111 216.728V-66.727zM2.111 107.938 51.519 75 2.111 42.062z"/>
+        <mask id="south-africa_svg__d" width="131" height="176" x="-27" y="-13" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+          <path fill="#fff" d="M-27-12.333 104 75l-131 87.334z"/>
+        </mask>
+        <g mask="url(#south-africa_svg__d)">
+          <path fill="#000" d="M-27-12.333 104 75l-131 87.334"/>
+          <path fill="#ffb81c" d="M156.481 75-10.852 186.557l-32.296-48.444L51.52 75.001l-94.667-63.112 32.295-48.444z"/>
+        </g>
+        <path fill="#007749" d="M109.288 57.534h125.711v34.933H109.288l-126.6 84.4-19.377-29.067L72.51 75-36.69 2.2l19.377-29.066z"/>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="south-africa_svg__a">
+      <path fill="#fff" d="M-27-1h262v152H-27z"/>
+    </clipPath>
+    <clipPath id="south-africa_svg__b">
+      <path fill="#fff" d="M-27-12.333h262v174.667H-27z"/>
+    </clipPath>
+  </defs>
+</svg>
